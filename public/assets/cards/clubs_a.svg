@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 190">
+  <rect x="2" y="2" width="136" height="186" rx="12" fill="#fffdf8" stroke="#241c14" stroke-width="3"/>
+  <text x="14" y="32" fill="#1c1c1c" font-family="Georgia, serif" font-size="26" font-weight="700">A</text>
+  <text x="14" y="56" fill="#1c1c1c" font-family="Georgia, serif" font-size="24">♣</text>
+  <text x="70" y="118" fill="#1c1c1c" font-family="Georgia, serif" font-size="72" text-anchor="middle">♣</text>
+  <g transform="translate(140 190) rotate(180)">
+    <text x="14" y="32" fill="#1c1c1c" font-family="Georgia, serif" font-size="26" font-weight="700">A</text>
+    <text x="14" y="56" fill="#1c1c1c" font-family="Georgia, serif" font-size="24">♣</text>
+  </g>
+</svg>

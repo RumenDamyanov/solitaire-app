@@ -1,0 +1,34 @@
+[[permission]]
+identifier = "allow-new-game"
+description = "Deal a Klondike game."
+commands.allow = ["new_game"]
+
+[[permission]]
+identifier = "allow-state"
+description = "Read the current Klondike layout."
+commands.allow = ["state"]
+
+[[permission]]
+identifier = "allow-move-cards"
+description = "Move cards between piles."
+commands.allow = ["move_cards"]
+
+[[permission]]
+identifier = "allow-draw"
+description = "Draw one card from the stock."
+commands.allow = ["draw"]
+
+[[permission]]
+identifier = "allow-recycle"
+description = "Turn the waste back into the stock."
+commands.allow = ["recycle"]
+
+[[permission]]
+identifier = "allow-undo"
+description = "Undo the last action."
+commands.allow = ["undo"]
+
+[[permission]]
+identifier = "allow-redo"
+description = "Redo the last undone action."
+commands.allow = ["redo"]

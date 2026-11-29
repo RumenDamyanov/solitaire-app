@@ -1,0 +1,39 @@
+# IDE
+.vscode/
+.cursor/
+.idea/
+.zed/
+
+# Internal AI docs and the local wiki source
+.ai/
+wiki/
+
+# Rust / Cargo
+target
+src-tauri/target/
+src-tauri/gen/schemas/
+src-tauri/WixTools/
+**/*.rs.bk
+
+# Secrets and logs
+.env
+.env.*
+*.log
+*.pem
+*.p12
+*.pfx
+*.key
+
+# JavaScript
+node_modules/
+dist/
+dist-ssr/
+*.local
+.npm/
+.vite/
+*.tsbuildinfo
+coverage/
+
+# OS
+.DS_Store
+Thumbs.db
