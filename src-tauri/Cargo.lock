@@ -2562,7 +2562,8 @@ dependencies = [
 [[package]]
 name = "rumenx-solitaire"
 version = "0.1.0"
-source = "git+https://github.com/RumenDamyanov/rust-solitaire.git?tag=v0.1.0#995e6b90ac2582eca2849cd423093c327733a9e3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "af9a2348bffe602d1942898c62ccc381ab9a3f51b07f9d9c9d5de0a2df26843f"
 dependencies = [
  "rand",
  "serde",

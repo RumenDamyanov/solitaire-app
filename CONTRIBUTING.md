@@ -15,7 +15,7 @@ npm install
 npm run tauri dev
 ```
 
-The engine crate is the git tag `v0.1.0` of [rust-solitaire](https://github.com/RumenDamyanov/rust-solitaire). That repository has to be readable for `cargo` to build the window.
+The engine crate is [rumenx-solitaire](https://crates.io/crates/rumenx-solitaire) 0.1.0 from crates.io.
 
 ## Checks
 

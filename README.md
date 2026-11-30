@@ -12,7 +12,7 @@ solitaire-app is a desktop Klondike solitaire program for macOS, Windows, and Li
 
 ## Engine
 
-The window calls [rust-solitaire](https://github.com/RumenDamyanov/rust-solitaire) in-process. Version 0.1.0 is Klondike, draw one card.
+The window calls [rumenx-solitaire](https://crates.io/crates/rumenx-solitaire) 0.1.0 in-process. That release is Klondike, draw one card. The sources are in [rust-solitaire](https://github.com/RumenDamyanov/rust-solitaire).
 
 ## Project documents
 
@@ -44,7 +44,7 @@ npm run build
 npm test
 ```
 
-`npm run build` typechecks the window and produces the frontend bundle. `npm test` runs the window tests and the Rust tests. GitHub Actions runs both on every push to `master` and on every pull request. The engine repository must be public before that job can fetch tag `v0.1.0`.
+`npm run build` typechecks the window and produces the frontend bundle. `npm test` runs the window tests and the Rust tests. GitHub Actions runs both on every push to `master` and on every pull request. The Rust tests download `rumenx-solitaire` 0.1.0 from crates.io.
 
 ### Releases
 

@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Depend on the published `rumenx-solitaire` 0.1.0 crate.
+
 ### Added
 
 - Desktop Klondike window that deals, moves, draws, recycles, undoes, and redoes through the in-process Rust engine.
